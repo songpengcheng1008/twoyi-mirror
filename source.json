@@ -1,0 +1,47 @@
+{
+  "name": "twoyi (patched)",
+  "identifier": "app.twoyi.patched.source",
+  "subtitle": "twoyi 授权解锁版",
+  "description": "twoyi 的自动补丁版本，安装后直接显示 Licensed，无需授权码。",
+  "iconURL": "https://raw.githubusercontent.com/songpengcheng1008/twoyi-mirror/main/icon.png",
+  "headerURL": "https://raw.githubusercontent.com/songpengcheng1008/twoyi-mirror/main/icon.png",
+  "website": "https://github.com/songpengcheng1008/twoyi-mirror",
+  "tintColor": "#2F6FED",
+  "featuredApps": [
+    "app.twoyi"
+  ],
+  "apps": [
+    {
+      "name": "twoyi",
+      "bundleIdentifier": "app.twoyi",
+      "developerName": "twoyi",
+      "subtitle": "在 iPhone 上运行 Android",
+      "localizedDescription": "twoyi 授权解锁版：安装后 License 显示 Licensed，可直接启动 Android。",
+      "iconURL": "https://raw.githubusercontent.com/songpengcheng1008/twoyi-mirror/main/icon.png",
+      "tintColor": "#2F6FED",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.5.0",
+          "buildVersion": "968",
+          "date": "2026-12-06",
+          "localizedDescription": "twoyi 1.5.0 (968) 授权已解锁",
+          "downloadURL": "https://github.com/songpengcheng1008/twoyi-mirror/releases/download/v1.5.0/twoyi_1.5.0_968_patched.ipa",
+          "size": 589942185,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.5.0",
+      "versionDate": "2026-12-06",
+      "versionDescription": "twoyi 1.5.0 (968) 授权已解锁",
+      "downloadURL": "https://github.com/songpengcheng1008/twoyi-mirror/releases/download/v1.5.0/twoyi_1.5.0_968_patched.ipa",
+      "size": 589942185
+    }
+  ],
+  "news": []
+}
