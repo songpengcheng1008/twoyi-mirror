@@ -25,10 +25,10 @@
         {
           "version": "1.5.0",
           "buildVersion": "968",
-          "date": "2026-12-06",
-          "localizedDescription": "twoyi 1.5.0 (968) 自动补丁版",
-          "downloadURL": "https://ghproxy.net/https://github.com/songpengcheng1008/twoyi-mirror/releases/download/v1.5.0/twoyi_1.5.0_968_safe.ipa",
-          "size": 589942188,
+          "date": "2026-12-07",
+          "localizedDescription": "twoyi 1.5.0 (968) 自动补丁版（修复 iOS 键盘输入）",
+          "downloadURL": "https://ghproxy.net/https://github.com/songpengcheng1008/twoyi-mirror/releases/download/v1.5.0/twoyi_1.5.0_968_safe3_imefix2.ipa",
+          "size": 590367002,
           "minOSVersion": "15.0"
         }
       ],
@@ -37,10 +37,10 @@
         "privacy": {}
       },
       "version": "1.5.0",
-      "versionDate": "2026-12-06",
-      "versionDescription": "twoyi 1.5.0 (968) 自动补丁版",
-      "downloadURL": "https://ghproxy.net/https://github.com/songpengcheng1008/twoyi-mirror/releases/download/v1.5.0/twoyi_1.5.0_968_safe.ipa",
-      "size": 589942188
+      "versionDate": "2026-12-07",
+      "versionDescription": "twoyi 1.5.0 (968) 自动补丁版（修复 iOS 键盘输入）",
+      "downloadURL": "https://ghproxy.net/https://github.com/songpengcheng1008/twoyi-mirror/releases/download/v1.5.0/twoyi_1.5.0_968_safe3_imefix2.ipa",
+      "size": 590367002
     }
   ],
   "news": []
