@@ -23,6 +23,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.5.1",
+          "buildVersion": "977",
+          "date": "2026-12-07",
+          "size": 590453621,
+          "localizedDescription": "Twoyi 1.5.1 (977) sessionfix1 会话兼容版",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://gh-proxy.com/https://github.com/songpengcheng1008/twoyi-mirror/releases/download/v1.5.1-977-sessionfix1/twoyi_1.5.1_977_sessionfix1.ipa"
+        },
+        {
           "version": "1.5.0",
           "buildVersion": "968",
           "date": "2026-12-07",
@@ -36,11 +45,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.5.0",
+      "version": "1.5.1",
       "versionDate": "2026-12-07",
-      "versionDescription": "twoyi 1.5.0 (968) 自动补丁版（修复后台恢复振动闪退，恢复原版自动关机）",
-      "downloadURL": "https://gh-proxy.com/https://github.com/songpengcheng1008/twoyi-mirror/releases/download/v1.5.0/twoyi_1.5.0_968_safe3_imefix2_hapticfix2.ipa",
-      "size": 590366972
+      "versionDescription": "Twoyi 1.5.1 (977) sessionfix1 会话兼容版",
+      "downloadURL": "https://gh-proxy.com/https://github.com/songpengcheng1008/twoyi-mirror/releases/download/v1.5.1-977-sessionfix1/twoyi_1.5.1_977_sessionfix1.ipa",
+      "size": 590453621
     }
   ],
   "news": []
