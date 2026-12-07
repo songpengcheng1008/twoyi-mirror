@@ -27,9 +27,9 @@
           "buildVersion": "977",
           "date": "2026-12-07",
           "size": 590453621,
-          "localizedDescription": "Twoyi 1.5.1 (977) sessionfix1 会话兼容版",
+          "localizedDescription": "Twoyi 1.5.1 (977) 会话兼容版",
           "minOSVersion": "15.0",
-          "downloadURL": "https://gh-proxy.com/https://github.com/songpengcheng1008/twoyi-mirror/releases/download/v1.5.1-977-sessionfix1/twoyi_1.5.1_977_sessionfix1.ipa"
+          "downloadURL": "https://gh-proxy.com/https://github.com/songpengcheng1008/twoyi-mirror/releases/download/v1.5.1-977/twoyi_1.5.1_977_patched.ipa"
         },
         {
           "version": "1.5.0",
@@ -47,8 +47,8 @@
       },
       "version": "1.5.1",
       "versionDate": "2026-12-07",
-      "versionDescription": "Twoyi 1.5.1 (977) sessionfix1 会话兼容版",
-      "downloadURL": "https://gh-proxy.com/https://github.com/songpengcheng1008/twoyi-mirror/releases/download/v1.5.1-977-sessionfix1/twoyi_1.5.1_977_sessionfix1.ipa",
+      "versionDescription": "Twoyi 1.5.1 (977) 会话兼容版",
+      "downloadURL": "https://gh-proxy.com/https://github.com/songpengcheng1008/twoyi-mirror/releases/download/v1.5.1-977/twoyi_1.5.1_977_patched.ipa",
       "size": 590453621
     }
   ],
